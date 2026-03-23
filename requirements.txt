@@ -1,0 +1,6 @@
+openai-whisper
+torch
+openai
+edge-tts
+pydub
+ 
